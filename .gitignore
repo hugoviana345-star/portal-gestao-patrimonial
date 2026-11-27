@@ -1,0 +1,21 @@
+
+# Bancos de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Senhas e configurações privadas
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
